@@ -1,0 +1,25 @@
+[h1]Morreu, mas Passa Bem (Bruno System Hats)[/h1]
+
+Coloque chapéus, capacetes e qualquer item de cabeça nos esqueletos, só de enfeite.
+
+[list]
+[*]Vale para qualquer item que se usa na cabeça
+[*]O item não gasta nem estraga enquanto está no esqueleto
+[*]O chapéu de minerador ilumina sem consumir carga (se tiver alguma carga)
+[*]O enfeite fica salvo com o mundo
+[*]Se o esqueleto for quebrado, o item cai no chão
+[/list]
+
+[h2]Como usar[/h2]
+[list]
+[*]Pegue o chapéu com o mouse e clique no esqueleto para colocar
+[*]Se ele já tiver um, os dois são trocados
+[*]Clique com o botão direito no esqueleto para tirar
+[*]Com o espanador de skins equipado, o botão direito troca a skin do chapéu
+[/list]
+
+[h2]Importante[/h2]
+[list]
+[*]Todos os jogadores do servidor precisam do mod
+[*]Tire os chapéus dos esqueletos antes de desativar o mod, senão eles se perdem
+[/list]
